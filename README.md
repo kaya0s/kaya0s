@@ -1,5 +1,5 @@
 <p align="center">
-<a href="https://github.com/kaya0s/kaya0s"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/grid-header?username=kaya0s&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F184663205%3Fu%3Da6a1849c32a78f6f07384e7351f2790ea27a14d3%26v%3D4&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/grid-header?username=kaya0s&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F184663205%3Fu%3Da6a1849c32a78f6f07384e7351f2790ea27a14d3%26v%3D4&mode=dark&v=2026-11-11" width="100%" alt="kaya0s, @kaya0s" /></picture></a>
+<a href="https://github.com/kaya0s"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/grid-header?username=kaya0s&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F184663205%3Fu%3Da6a1849c32a78f6f07384e7351f2790ea27a14d3%26v%3D4&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/grid-header?username=kaya0s&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F184663205%3Fu%3Da6a1849c32a78f6f07384e7351f2790ea27a14d3%26v%3D4&mode=dark&v=2026-11-11" width="100%" alt="kaya0s, @kaya0s" /></picture></a>
 </p>
 
 <p align="center">
