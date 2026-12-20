@@ -29,13 +29,8 @@
 <a href="https://github.com/kaya0s/launchdeck"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/grid-card?username=kaya0s&i=3&r=launchdeck&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/grid-card?username=kaya0s&i=3&r=launchdeck&mode=dark&v=2026-11-11" width="49%" alt="launchdeck: send shell commands/open installed softwares and browse from internet from mobile to your desktop agent  remotely" /></picture></a>
 </p>
 
-<p align="center">
-<a href="https://github.com/kaya0s"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/grid-link?username=kaya0s&title=GitHub&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/grid-link?username=kaya0s&title=GitHub&mode=dark&v=2026-11-11" width="23%" alt="GitHub" /></picture></a>
-<a href="https://www.gitskins.com/kaya0s"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/grid-link?username=kaya0s&title=GitSkins&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/grid-link?username=kaya0s&title=GitSkins&mode=dark&v=2026-11-11" width="23%" alt="GitSkins" /></picture></a>
-</p>
+
 
 <p align="center">
 <picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/grid-footer?username=kaya0s&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/grid-footer?username=kaya0s&mode=dark&v=2026-11-11" width="100%" alt="git push origin main: Everything up-to-date" /></picture>
 </p>
-
-<p align="center"><sub>Made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=kaya0s">GitSkins</a></sub></p>
